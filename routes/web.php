@@ -153,6 +153,10 @@ Route::prefix('laporan')->group(function () {
     Route::get('/excel', [LaporanController::class, 'exportExcel']);
 });
 
+Route::get('/kontak', function () {
+    return view('kontak');
+});
+
 Route::fallback(function () {
     return "<h2 style='color:red; text-align:center; margin-top:50px;'>
             Maaf, halaman yang Anda cari tidak ditemukan (404). <br>
